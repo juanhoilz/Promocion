@@ -1,0 +1,40 @@
+body {
+            font-family: 'Inter', sans-serif;
+            /* CORRECCIÓN: Usamos la sintaxis url() para la imagen local */
+            /* Asegúrate de que tu carpeta 'img' esté en el mismo directorio que este archivo index.html */
+            background-image: url('img/4in.jpg'); /* RUTA A TU IMAGEN LOCAL */
+            background-size: cover;
+            background-position: center center;
+            background-attachment: fixed; /* Mantiene el fondo fijo al hacer scroll */
+        }
+
+        /* Contenedor para el confeti */
+        .confetti-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none; /* Permite hacer clic a través del confeti */
+            z-index: 999;
+        }
+
+        .confetti {
+            position: absolute;
+            width: 8px;
+            height: 16px;
+            background: #f00; /* Color por defecto */
+            top: -20px; /* Inicia fuera de la pantalla */
+            opacity: 0.8;
+            animation: confetti-fall linear infinite;
+        }
+        
+        /* Animación de caída */
+        @keyframes confetti-fall {
+            from {
+                transform: translateY(0) rotate(0deg);
+            }
+            to {
+                transform: translateY(105vh) rotate(720deg);
+            }
+        }
